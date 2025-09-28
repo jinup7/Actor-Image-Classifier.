@@ -1,0 +1,13 @@
+# Core
+numpy
+pandas
+matplotlib
+Pillow
+opencv-python
+scikit-learn
+
+# Deep Learning
+tensorflow
+
+# Jupyter
+notebook
